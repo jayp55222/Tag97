@@ -8,7 +8,7 @@ const Experience = () => {
         <div className="max-w-7xl mx-auto px-4">
           {/* Title */}
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-6xl font-bold">Experience</h2>
+            <h2 className="text-3xl sm:text-6xl font-bold font-BwNistaInt">Experience</h2>
           </div>
 
           {/* Experience Grid */}
@@ -20,8 +20,8 @@ const Experience = () => {
                 alt="icon"
                 className="mx-auto mb-4"
               />
-              <p className="text-gray-600">Jan 2007 - Feb 2009</p>
-              <h4 className="text-xl font-semibold">Junior UX Designer</h4>
+              <p className="text-gray-600 font-roboto">Jan 2007 - Feb 2009</p>
+              <h4 className="text-xl font-base font-playfair">Junior UX Designer</h4>
               <h6 className="text-gray-500">WEBEX</h6>
             </div>
 
@@ -32,8 +32,8 @@ const Experience = () => {
                 alt="icon"
                 className="mx-auto mb-4"
               />
-              <p className="text-gray-600">Mar 2009 - Aug 2014</p>
-              <h4 className="text-xl font-semibold">UX &amp; UI Designer</h4>
+              <p className="text-gray-600 font-roboto">Mar 2009 - Aug 2014</p>
+              <h4 className="text-xl font-base font-playfair">UX &amp; UI Designer</h4>
               <h6 className="text-gray-500">AUGMEDIX</h6>
             </div>
 
@@ -44,8 +44,8 @@ const Experience = () => {
                 alt="icon"
                 className="mx-auto mb-4"
               />
-              <p className="text-gray-600">Sep 2014 - Present</p>
-              <h4 className="text-xl font-semibold">Senior UI Designer</h4>
+              <p className="text-gray-600 font-roboto">Sep 2014 - Present</p>
+              <h4 className="text-xl font-base font-playfair">Senior UI Designer</h4>
               <h6 className="text-gray-500">THEMEFISHER</h6>
             </div>
           </div>

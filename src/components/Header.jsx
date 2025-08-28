@@ -13,7 +13,7 @@ const Header = () => {
   return (
     <>
       <header className="w-full flex flex-col sm:py-2 sm:px-8 lg:py-4 lg:px-24 fixed bg-[#41228E] items-center z-[15]">
-        <nav className="flex items-center justify-between bg-[#41228E] p-8 w-full">
+        <nav className="flex font-BwNistaInt items-center justify-between bg-[#41228E] p-8 w-full">
           <a
             className="md:block"
             href="index-2.html"

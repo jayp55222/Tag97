@@ -9,7 +9,7 @@ const Skills = () => {
           <div className="flex flex-wrap -mx-4">
             {/* Section Title */}
             <div className="w-full text-center mb-8">
-              <h2 className="text-3xl sm:text-6xl font-bold">Skills</h2>
+              <h2 className="text-3xl sm:text-6xl font-bold font-BwNistaInt">Skills</h2>
             </div>
 
             {/* Skill 1 */}
@@ -22,7 +22,7 @@ const Skills = () => {
                   <div className="wave w-full h-full" data-progress="90%" />
                 </div>
                 <div className="bg-white py-4">
-                  <h4 className="text-lg font-semibold">Web Design (90%)</h4>
+                  <h4 className="text-lg font-base font-playfair">Web Design (90%)</h4>
                 </div>
               </div>
             </div>
@@ -37,7 +37,7 @@ const Skills = () => {
                   <div className="wave w-full h-full" data-progress="60%" />
                 </div>
                 <div className="bg-white py-4">
-                  <h4 className="text-lg font-semibold">Logo Design (60%)</h4>
+                  <h4 className="text-lg font-base font-playfair">Logo Design (60%)</h4>
                 </div>
               </div>
             </div>
@@ -52,7 +52,7 @@ const Skills = () => {
                   <div className="wave w-full h-full" data-progress="80%" />
                 </div>
                 <div className="bg-white py-4">
-                  <h4 className="text-lg font-semibold">After Effects (80%)</h4>
+                  <h4 className="text-lg font-base font-playfair">After Effects (80%)</h4>
                 </div>
               </div>
             </div>
@@ -67,7 +67,7 @@ const Skills = () => {
                   <div className="wave w-full h-full" data-progress="70%" />
                 </div>
                 <div className="bg-white py-4">
-                  <h4 className="text-lg font-semibold">Web App (70%)</h4>
+                  <h4 className="text-lg font-base font-playfair">Web App (70%)</h4>
                 </div>
               </div>
             </div>

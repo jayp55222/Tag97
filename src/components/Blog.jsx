@@ -7,7 +7,7 @@ const Blog = () => {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-6xl font-bold">Blogs</h2>
+            <h2 className="text-3xl sm:text-6xl font-bold font-BwNistaInt">Blogs</h2>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -21,19 +21,19 @@ const Blog = () => {
               <div className="p-6">
                 <h4 className="text-2xl font-semibold mb-3">
                   <a
-                    className="text-gray-900 hover:text-[#41228E]"
+                    className="text-gray-900 hover:text-[#41228E] text-2xl font-normal font-playfair"
                     href="blog-single.html"
                   >
                     Amazon increase income 1.5 Million
                   </a>
                 </h4>
-                <p className="text-gray-600 mb-4 text-base">
+                <p className="text-gray-600 mb-4 text-base font-roboto">
                   Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed
                   do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                 </p>
                 <a
                   href="blog-single.html"
-                  className="inline-block text-sm bg-[#41228E] text-white px-4 py-2 rounded-lg hover:bg-[#41228E] transition"
+                  className="inline-block font-playfair font-semibold text-sm bg-[#41228E] text-white px-4 py-2 rounded-lg hover:bg-[#41228E] transition"
                 >
                   Read More
                 </a>
@@ -50,19 +50,19 @@ const Blog = () => {
               <div className="p-6">
                 <h4 className="text-2xl font-semibold mb-3">
                   <a
-                    className="text-gray-900 hover:text-[#41228E]"
+                    className="text-gray-900 hover:text-[#41228E] text-2xl font-normal font-playfair"
                     href="blog-single.html"
                   >
                     Amazon increase income 1.5 Million
                   </a>
                 </h4>
-                <p className="text-gray-600 mb-4 text-base">
+                <p className="text-gray-600 mb-4 text-base font-roboto">
                   Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed
                   do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                 </p>
                 <a
                   href="blog-single.html"
-                  className="inline-block text-sm bg-[#41228E] text-white px-4 py-2 rounded-lg hover:bg-[#4e2aaa] transition"
+                  className="inline-block font-playfair font-semibold text-sm bg-[#41228E] text-white px-4 py-2 rounded-lg hover:bg-[#4e2aaa] transition"
                 >
                   Read More
                 </a>
@@ -79,19 +79,19 @@ const Blog = () => {
               <div className="p-6">
                 <h4 className="text-2xl font-semibold mb-3">
                   <a
-                    className="text-gray-900 hover:text-[#41228E]"
+                    className="text-gray-900 hover:text-[#41228E] text-2xl font-normal font-playfair"
                     href="blog-single.html"
                   >
                     Amazon increase income 1.5 Million
                   </a>
                 </h4>
-                <p className="text-gray-600 mb-4 text-base">
+                <p className="text-gray-600 mb-4 text-base font-roboto">
                   Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed
                   do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                 </p>
                 <a
                   href="blog-single.html"
-                  className="inline-block text-sm bg-[#41228E] text-white px-4 py-2 rounded-lg hover:bg-[#41228E] transition"
+                  className="inline-block font-playfair font-semibold text-sm bg-[#41228E] text-white px-4 py-2 rounded-lg hover:bg-[#41228E] transition"
                 >
                   Read More
                 </a>

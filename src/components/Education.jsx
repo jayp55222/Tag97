@@ -8,7 +8,7 @@ const Education = () => {
         <div className="max-w-7xl mx-auto px-4 relative ">
           {/* Title */}
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-6xl font-bold">Education</h2>
+            <h2 className="text-3xl sm:text-6xl font-bold font-BwNistaInt">Education</h2>
           </div>
 
           {/* Education Grid */}
@@ -22,8 +22,8 @@ const Education = () => {
                 />
               </div>
               <div>
-                <p className="text-gray-800 mb-1">2006</p>
-                <h4 className="text-xl font-semibold">Masters in UX Design</h4>
+                <p className="text-gray-800 mb-1 font-roboto">2006</p>
+                <h4 className="text-xl font-base font-playfair">Masters in UX Design</h4>
                 <p className="text-gray-500">
                   Massachusetts Institute of Technology
                 </p>
@@ -39,8 +39,8 @@ const Education = () => {
                 />
               </div>
               <div>
-                <p className="text-gray-800 mb-1">2004</p>
-                <h4 className="text-xl font-semibold">Honours in Fine Arts</h4>
+                <p className="text-gray-800 mb-1 font-roboto">2004</p>
+                <h4 className="text-xl font-base font-playfair">Honours in Fine Arts</h4>
                 <p className="text-gray-500">Harvard University</p>
               </div>
             </div>
@@ -54,8 +54,8 @@ const Education = () => {
                 />
               </div>
               <div>
-                <p className="text-gray-800 mb-1">2000</p>
-                <h4 className="text-xl font-semibold">
+                <p className="text-gray-800 mb-1 font-roboto">2000</p>
+                <h4 className="text-xl font-base font-playfair">
                   Higher Secondary Certificate
                 </h4>
                 <p className="text-gray-500">Cardiff School</p>
@@ -71,8 +71,8 @@ const Education = () => {
                 />
               </div>
               <div>
-                <p className="text-gray-800 mb-1">1998</p>
-                <h4 className="text-xl font-semibold">
+                <p className="text-gray-800 mb-1 font-roboto">1998</p>
+                <h4 className="text-xl font-base font-playfair">
                   Secondary School Certificate
                 </h4>
                 <p className="text-gray-500">Cardiff School</p>

@@ -4,7 +4,9 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        myfont: ["Customfont", "sans-serif"], // fallback if font fails
+        BwNistaInt: ["BwNistaInt-xBd", "sans-serif"], // fallback if font fails
+        playfair: ["'Playfair Display'", "sans-serif"],
+        roboto: ["'Roboto'", "sans-serif"],
       },
       keyframes: {
         slide: {

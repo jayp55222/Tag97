@@ -45,7 +45,7 @@ function Testimonial() {
         <div className="max-w-7xl mx-auto px-4">
           {/* Section Title */}
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-6xl font-bold text-white">
+            <h2 className="text-3xl sm:text-6xl font-bold text-white font-BwNistaInt">
               Testimonials
             </h2>
           </div>
@@ -66,7 +66,7 @@ function Testimonial() {
                 <i className="text-white text-3xl sm:text-4xl mb-4 inline-block">
                   ❝
                 </i>
-                <p className="text-white mb-6 leading-relaxed text-lg">
+                <p className="text-white mb-6 leading-relaxed text-lg font-roboto">
                   {item.text}
                 </p>
                 <img
@@ -74,7 +74,7 @@ function Testimonial() {
                   alt={item.name}
                   className="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-full mb-4 object-cover"
                 />
-                <h4 className="text-white font-semibold text-lg sm:text-xl">
+                <h4 className="text-white font-base font-playfair text-lg sm:text-xl">
                   {item.name}
                 </h4>
                 <h6 className="text-gray-200 text-sm sm:text-base">

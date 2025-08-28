@@ -8,7 +8,7 @@ const Portfolio = () => {
         <div className="max-w-7xl mx-auto px-4">
           {/* Section Title */}
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-6xl font-bold">Portfolio</h2>
+            <h2 className="text-3xl sm:text-6xl font-bold font-BwNistaInt">Portfolio</h2>
           </div>
 
           {/* Portfolio Grid */}
@@ -23,7 +23,7 @@ const Portfolio = () => {
               <div className="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
                 <a
                   href="project-single.html"
-                  className="bg-white text-gray-800 px-4 py-2 text-sm rounded shadow"
+                  className="bg-white text-gray-800 px-4 py-2 text-lg rounded shadow font-playfair font-semibold"
                 >
                   view project
                 </a>
@@ -40,7 +40,7 @@ const Portfolio = () => {
               <div className="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
                 <a
                   href="project-single.html"
-                  className="bg-white text-gray-800 px-4 py-2 text-sm rounded shadow"
+                  className="bg-white text-gray-800 px-4 py-2 text-lg rounded shadow font-playfair font-semibold"
                 >
                   view project
                 </a>
@@ -57,7 +57,7 @@ const Portfolio = () => {
               <div className="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
                 <a
                   href="project-single.html"
-                  className="bg-white text-gray-800 px-4 py-2 text-sm rounded shadow"
+                  className="bg-white text-gray-800 px-4 py-2 text-lg rounded shadow font-playfair font-semibold"
                 >
                   view project
                 </a>
@@ -74,7 +74,7 @@ const Portfolio = () => {
               <div className="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
                 <a
                   href="project-single.html"
-                  className="bg-white text-gray-800 px-4 py-2 text-sm rounded shadow"
+                  className="bg-white text-gray-800 px-4 py-2 text-lg rounded shadow font-playfair font-semibold"
                 >
                   view project
                 </a>
@@ -91,7 +91,7 @@ const Portfolio = () => {
               <div className="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
                 <a
                   href="project-single.html"
-                  className="bg-white text-gray-800 px-4 py-2 text-sm rounded shadow"
+                  className="bg-white text-gray-800 px-4 py-2 text-lg rounded shadow font-playfair font-semibold"
                 >
                   view project
                 </a>

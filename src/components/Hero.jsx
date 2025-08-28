@@ -14,7 +14,7 @@ const Hero = () => {
         <div className="container mx-auto">
           <div className="flex sm:ml-24 md:ml-28 justify-start">
             <div className="max-w-6xl text-start">
-              <h1 className="text-white font-bold font-[BwNistaInt-xBd] text-5xl md:text-7xl leading-tight relative z-10">
+              <h1 className="text-white font-bold font-BwNistaInt text-5xl md:text-7xl leading-tight relative z-10">
                 Hi! I’m <br /> Christoher <br /> UX designer
               </h1>
             </div>
