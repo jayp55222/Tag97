@@ -4,32 +4,32 @@ const Footer = () => {
   return (
     <>
       {/* footer */}
-      <footer className="bg-gray-900">
+      <footer className="bg-black">
         <div className="py-16">
           <div className="mx-auto px-4">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left md:mx-28">
               {/* Email */}
               <div>
-                <h5 className="text-gray-300 text-lg font-semibold mb-2">
+                <h5 className="text-gray-500 text-lg font-semibold mb-2 font-playfair">
                   Email
                 </h5>
-                <p className="text-white text-lg">steve.fruits@email.com</p>
+                <p className="text-white text-lg font-playfair">steve.fruits@email.com</p>
               </div>
 
               {/* Phone */}
               <div>
-                <h5 className="text-gray-300 text-lg font-semibold mb-2">
+                <h5 className="text-gray-500 text-lg font-semibold mb-2 font-playfair">
                   Phone
                 </h5>
-                <p className="text-white text-lg">+880 2544 658 256</p>
+                <p className="text-white text-lg font-playfair">+880 2544 658 256</p>
               </div>
 
               {/* Address */}
               <div>
-                <h5 className="text-gray-300 text-lg font-semibold mb-2">
+                <h5 className="text-gray-500 text-lg font-semibold mb-2 font-playfair">
                   Address
                 </h5>
-                <p className="text-white text-lg">
+                <p className="text-white text-lg font-playfair">
                   125/A, CA Commercial Area, California, USA
                 </p>
               </div>
@@ -38,7 +38,7 @@ const Footer = () => {
         </div>
 
         {/* Footer Bottom */}
-        <div className="border-t border-gray-800 text-center py-6">
+        <div className="border-t border-gray-800 text-center py-6 font-roboto">
           <p className="text-gray-400 text-sm">
             Copyright © a theme by{" "}
             <a

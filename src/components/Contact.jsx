@@ -8,7 +8,7 @@ const Contact = () => {
         <div className="max-w-7xl mx-auto px-4">
           {/* Section Title */}
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-6xl font-bold font-BwNistaInt">Contact Info</h2>
+            <h2 className="text-4xl sm:text-6xl font-bold font-BwNistaInt">Contact Info</h2>
           </div>
 
           {/* Contact Form Box */}
